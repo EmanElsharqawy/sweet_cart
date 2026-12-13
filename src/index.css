@@ -1,0 +1,14 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fcf8f5;
+  color: #260f08;
+}
+
+button {
+  cursor: pointer;
+}
